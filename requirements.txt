@@ -1,0 +1,19 @@
+# LangGraph Multi-Agent System Requirements
+
+# Core LangGraph and LangChain packages
+langgraph>=0.2.0
+langchain>=0.1.0
+langchain-google-genai>=2.0.0
+
+# Core dependencies
+python-dotenv>=1.0.0
+typing-extensions>=4.0.0
+
+# Optional but recommended for production
+tavily-python>=0.3.0  # For real web search
+langsmith>=0.1.0      # For tracing and monitoring
+
+# Development dependencies (optional)
+pytest>=7.0.0
+black>=23.0.0
+flake8>=6.0.0
